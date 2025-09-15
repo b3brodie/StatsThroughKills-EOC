@@ -1,0 +1,12 @@
+[
+  {
+    "type": "MOD_INFO",
+    "id": "rpg_leveling",
+    "name": "RPG Leveling (formerly Stats Through Kills)",
+    "authors": [ "KamikazieBoater" ],
+    "maintainers": [ "KamikazieBoater" ],
+    "description": "Modernization of the Stats Through Kills mod, taking design inspiration from Bombastic Perks.",
+    "category": "misc_additions",
+    "dependencies": [ "dda" ]
+  }
+]
