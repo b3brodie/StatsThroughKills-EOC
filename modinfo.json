@@ -1,8 +1,8 @@
 [
   {
     "type": "MOD_INFO",
-    "id": "rpg_leveling",
-    "name": "RPG Leveling (formerly Stats Through Kills)",
+    "id": "stk_eoc",
+    "name": "Stats Through Kills - EOC",
     "authors": [ "KamikazieBoater" ],
     "maintainers": [ "KamikazieBoater" ],
     "description": "Modernization of the Stats Through Kills mod, taking design inspiration from Bombastic Perks.",
