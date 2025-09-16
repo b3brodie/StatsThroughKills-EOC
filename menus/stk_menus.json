@@ -2,7 +2,7 @@
   {
     "type": "talk_topic",
     "id": "TALK_STK_MENU_MAIN",
-    "dynamic_line": "Level: <u_val:stk_level> (Max: <u_val:stk_max_level>)\nPoints: <u_val:stk_points>\nEXP: <u_val:stk_exp_current>.\nEXP for next level: <u_val:stk_exp_to_level>",
+    "dynamic_line": "Level: <u_val:stk_level> (Max: <u_val:stk_max_level>)\nPoints: <u_val:stk_points>\nEXP: <u_val:stk_exp_current>\nEXP for next level: <u_val:stk_exp_to_level>",
     "responses": [
       {
         "condition": { "and": [ { "math": [ "u_stk_points > 0" ] }, { "math": [ "u_val('strength_base') < 20" ] } ] },
@@ -48,6 +48,7 @@
       { "text": "Notifications", "topic": "TALK_STK_MENU_LEVEL_NOTIFICATIONS" },
       { "text": "Max Level", "topic": "TALK_STK_MENU_MAX_LEVEL" },
       { "text": "Exp Formula", "topic": "TALK_STK_MENU_EXP_FORMULA" },
+      { "text": "Debug", "topic": "TALK_STK_MENU_DEBUG" },
       { "text": "Back", "topic": "TALK_STK_MENU_MAIN" },
       { "text": "Quit", "topic": "TALK_DONE" }
     ]
@@ -125,6 +126,42 @@
         "failure_explanation": "Cannot set a constant below 0",
         "failure_topic": "TALK_STK_MENU_EXP_FORMULA",
         "topic": "TALK_STK_MENU_EXP_FORMULA"
+      },
+      { "text": "Back", "topic": "TALK_STK_MENU_CONFIG" },
+      { "text": "Quit", "topic": "TALK_DONE" }
+    ]
+  },
+  {
+    "type": "talk_topic",
+    "id": "TALK_STK_MENU_DEBUG",
+    "dynamic_line": {
+      "math": [ "u_stk_debug == 1" ],
+      "yes": "Level: <u_val:stk_level> (Max: <u_val:stk_max_level>)\nPoints: <u_val:stk_points>\nEXP: <u_val:stk_exp_current>\nDebug is ENABLED",
+      "no": "Debug is DISABLED"
+    },
+    "responses": [
+      {
+        "text": "Toggle Debug",
+        "effect": [ { "math": [ "u_stk_debug = (u_stk_debug + 1) % 2" ] } ],
+        "topic": "TALK_STK_MENU_DEBUG"
+      },
+      {
+        "text": "Set Level",
+        "effect": [ { "math": [ "u_stk_level = num_input('Set Level:', 0)" ] } ],
+        "condition": { "math": [ "u_stk_debug == 1" ] },
+        "topic": "TALK_STK_MENU_DEBUG"
+      },
+      {
+        "text": "Set Points",
+        "effect": [ { "math": [ "u_stk_points = num_input('Set Points:', 0)" ] } ],
+        "condition": { "math": [ "u_stk_debug == 1" ] },
+        "topic": "TALK_STK_MENU_DEBUG"
+      },
+      {
+        "text": "Set EXP",
+        "effect": [ { "math": [ "u_stk_exp_current = num_input('Set EXP:', 0)" ] } ],
+        "condition": { "math": [ "u_stk_debug == 1" ] },
+        "topic": "TALK_STK_MENU_DEBUG"
       },
       { "text": "Back", "topic": "TALK_STK_MENU_CONFIG" },
       { "text": "Quit", "topic": "TALK_DONE" }

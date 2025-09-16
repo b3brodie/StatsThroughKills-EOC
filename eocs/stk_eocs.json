@@ -26,11 +26,11 @@
       { "math": [ "u_stk_exp_mult = 1000" ] },
       { "math": [ "u_stk_exp_const = 0" ] },
       { "math": [ "u_stk_exp_current = 0" ] },
-      { "math": [ "u_stk_exp_spent = 0" ] },
       { "math": [ "u_stk_level = 0" ] },
       { "math": [ "u_stk_max_level = 20" ] },
       { "math": [ "u_stk_points = 0" ] },
       { "math": [ "u_stk_silent = 0" ] },
+      { "math": [ "u_stk_debug = 0" ] },
       { "u_add_trait": "stk_container" }
     ]
   },
@@ -58,7 +58,6 @@
     "effect": [
       { "math": [ "u_stk_points++" ] },
       { "math": [ "u_stk_level++" ] },
-      { "math": [ "u_stk_exp_spent += u_stk_exp_to_level" ] },
       { "math": [ "u_stk_exp_current -= u_stk_exp_to_level" ] },
       { "run_eocs": [ "EOC_stk_exp_to_level", "EOC_stk_level_up_notification" ] }
     ]
