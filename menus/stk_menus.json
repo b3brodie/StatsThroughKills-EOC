@@ -5,33 +5,33 @@
     "dynamic_line": "Level: <u_val:stk_level> (Max: <u_val:stk_max_level>)\nPoints: <u_val:stk_points>\nEXP: <u_val:stk_exp_current>\nEXP for next level: <u_val:stk_exp_to_level>",
     "responses": [
       {
-        "condition": { "and": [ { "math": [ "u_stk_points > 0" ] }, { "math": [ "u_val('strength_base') < 20" ] } ] },
+        "condition": { "math": [ "u_stk_points > 0" ] },
         "text": "Gain Strength",
-        "failure_explanation": "Requirements: at least 1 point, base stat < 20",
+        "failure_explanation": "Requirements: at least 1 point",
         "failure_topic": "TALK_STK_MENU_FAIL",
         "effect": [ { "math": [ "u_val('strength_base')++" ] }, { "math": [ "u_stk_points--" ] } ],
         "topic": "TALK_STK_MENU_MAIN"
       },
       {
-        "condition": { "and": [ { "math": [ "u_stk_points > 0" ] }, { "math": [ "u_val('dexterity_base') < 20" ] } ] },
+        "condition": { "math": [ "u_stk_points > 0" ] },
         "text": "Gain Dexterity",
-        "failure_explanation": "Requirements: at least 1 point, base stat < 20",
+        "failure_explanation": "Requirements: at least 1 point",
         "failure_topic": "TALK_STK_MENU_FAIL",
         "effect": [ { "math": [ "u_val('dexterity_base')++" ] }, { "math": [ "u_stk_points--" ] } ],
         "topic": "TALK_STK_MENU_MAIN"
       },
       {
-        "condition": { "and": [ { "math": [ "u_stk_points > 0" ] }, { "math": [ "u_val('intelligence_base') < 20" ] } ] },
+        "condition": { "math": [ "u_stk_points > 0" ] },
         "text": "Gain Intelligence",
-        "failure_explanation": "Requirements: at least 1 point, base stat < 20",
+        "failure_explanation": "Requirements: at least 1 point",
         "failure_topic": "TALK_STK_MENU_FAIL",
         "effect": [ { "math": [ "u_val('intelligence_base')++" ] }, { "math": [ "u_stk_points--" ] } ],
         "topic": "TALK_STK_MENU_MAIN"
       },
       {
-        "condition": { "and": [ { "math": [ "u_stk_points > 0" ] }, { "math": [ "u_val('perception_base') < 20" ] } ] },
+        "condition": { "math": [ "u_stk_points > 0" ] },
         "text": "Gain Perception",
-        "failure_explanation": "Requirements: at least 1 point, base stat < 20",
+        "failure_explanation": "Requirements: at least 1 point",
         "failure_topic": "TALK_STK_MENU_FAIL",
         "effect": [ { "math": [ "u_val('perception_base')++" ] }, { "math": [ "u_stk_points--" ] } ],
         "topic": "TALK_STK_MENU_MAIN"
